@@ -2,7 +2,7 @@
 
 ## About me
 
-My name is Luke Warner and I'm from Idaho. I'm recently graduated with a B.S. in Software Engineering with an emphasis in Web Development at BYU-Idaho. I started my M.S. in Management of Technology at Arizona State University.
+My name is Luke Warner and I'm from Idaho. I'm recently graduated with a B.S. in Software Engineering with an emphasis in Web Development at BYU-Idaho. I am working on my M.S. in Management of Technology at Arizona State University.
 
 ## Technologies and Tools
 
