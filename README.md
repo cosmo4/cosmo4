@@ -2,11 +2,11 @@
 
 ## About me
 
-My name is Luke Warner and I'm from Idaho. I'm recently graduated with a B.S. in Software Engineering with an emphasis in Web Development at BYU-Idaho.
+My name is Luke Warner and I'm from Idaho. I'm recently graduated with a B.S. in Software Engineering with an emphasis in Web Development at BYU-Idaho. I started my M.S. in Management of Technology at Arizona State University.
 
 ## Technologies and Tools
 
-- Proficient in: TypeScript, Next.js, JavaScript, Node.js, Express, HTML, CSS, C#, .NET, ASP.NET Core, SQL, Python
+- Proficient in: TypeScript, Next.js, JavaScript, Node.js, Express, HTML, CSS, Docker, C#, .NET, ASP.NET Core, SQL, Python
 - Skills: Communication, Customer Service, Team work, Problem Solving, Passion for Learning
 
 ## ✨ Top Projects ✨
