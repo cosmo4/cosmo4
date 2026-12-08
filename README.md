@@ -13,7 +13,7 @@ My name is Luke Warner. I grew up in Idaho and currently live in the Seattle Was
 - Skills: Communication, Customer Service, Team work, Problem Solving, Passion for Learning
 
 ## ✨ Top Projects ✨
-* Keep Journaling (Business venture in progress): [Link to page](https://keep-journaling.com) | [Link to pitch deck](https://docs.google.com/presentation/d/1R84xTq1iKsupKLxiR181LvdBFyJN04q61BkqeY8GBgI/edit?usp=sharing)
+* Keep Journaling (Business venture in progress): [Link to page](https://keep-journaling.com) | [Link to pitch deck](https://docs.google.com/presentation/d/1R84xTq1iKsupKLxiR181LvdBFyJN04q61BkqeY8GBgI/edit?usp=sharing) | [Link to pitch video](https://drive.google.com/file/d/1JkBw0K9LZHY8vO9TbRuhVyeiwRro6Trj/view?usp=sharing)
 * Photography Website: [Link to page](https://marymillsphotography.com) | [Link to code](https://github.com/cosmo4/mary-photography)
 * Wedding Announcement Website: [Link to page](https://cosmo4.github.io/hannah-ben/index.html) | [Link to code](https://github.com/cosmo4/hannah-ben)
 * Game made with Unity: [Flappy Pig](https://simmer.io/@cosmo4/flappy-pig)
