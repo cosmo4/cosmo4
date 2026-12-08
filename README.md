@@ -1,8 +1,11 @@
 # Hello there 👋
 
-## About me
+## Quick Overview
 
-My name is Luke Warner and I'm from Idaho. I'm recently graduated with a B.S. in Software Engineering with an emphasis in Web Development at BYU-Idaho. I am working on my M.S. in Management of Technology at Arizona State University.
+Full-stack software engineer passionate about building scalable, user-focused technology that delivers meaningful business value. Skilled in React, TypeScript, and modern software architecture, with experience leading complex projects from concept to production. Combines technical expertise with graduate studies in Management of Technology at Arizona State University, focusing on business opportunity validation, data-driven decision-making, and the strategic use of technology to create competitive advantage.
+
+## About Me
+My name is Luke Warner. I grew up in Idaho and currently live in the Seattle Washington area. I recently graduated with a B.S. in Software Engineering at BYU-Idaho and am currently working on my M.S. in Management of Technology at Arizona State University.
 
 ## Technologies and Tools
 
@@ -10,6 +13,7 @@ My name is Luke Warner and I'm from Idaho. I'm recently graduated with a B.S. in
 - Skills: Communication, Customer Service, Team work, Problem Solving, Passion for Learning
 
 ## ✨ Top Projects ✨
+* Keep Journaling (Business venture in progress): [Link to page](https://keep-journaling.com) | [Link to pitch deck](https://docs.google.com/presentation/d/1R84xTq1iKsupKLxiR181LvdBFyJN04q61BkqeY8GBgI/edit?usp=sharing)
 * Photography Website: [Link to page](https://marymillsphotography.com) | [Link to code](https://github.com/cosmo4/mary-photography)
 * Wedding Announcement Website: [Link to page](https://cosmo4.github.io/hannah-ben/index.html) | [Link to code](https://github.com/cosmo4/hannah-ben)
 * Game made with Unity: [Flappy Pig](https://simmer.io/@cosmo4/flappy-pig)
